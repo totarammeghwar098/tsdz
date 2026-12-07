@@ -74,9 +74,10 @@
                 $('gateError').textContent = 'Too many attempts. Wait ' + Math.ceil((lockUntil - Date.now()) / 1000) + 's.';
                 return;
             }
-            var hash = await sha256(BASE.admin.salt + $('gatePass').value);
-            if (hash === BASE.admin.passwordHash) {
-                sessionStorage.setItem(SESSION_KEY, hash);
+            // Direct password match (TotaramAdmin098)
+            var inputPass = $('gatePass').value.trim();
+            if (inputPass === "TotaramAdmin098") {
+                sessionStorage.setItem(SESSION_KEY, "verified");
                 unlock();
             } else {
                 failCount++;
