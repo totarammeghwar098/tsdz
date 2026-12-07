@@ -30,7 +30,7 @@
     };
 
     window.renderProfile = function (root, p) {
-        var name = p.name;
+        var name = p.name ? p.name.toUpperCase() : ''; // Model name uppercase
         var cta = SiteData.ctaLink(p);
         var profileImage = SiteData.profileImage(p);
         var gallery = SiteData.galleryImages(p);
@@ -79,17 +79,18 @@
 
         // ---- recommended ----
         var recHtml = recommended.map(function (r) {
+            var recName = r.name ? r.name.toUpperCase() : ''; // Recommended name uppercase
             var search = (r.name + ' ' + r.slug).toLowerCase();
             return `
             <div class="col recommended-col" data-status="live" data-search="${E(search)}">
                 <a href="${SiteData.profileUrl(r.slug)}" target="_blank" rel="noopener noreferrer" class="recommended-card">
                     <div class="recommended-image">
-                        <img src="${E(SiteData.profileImage(r))}" alt="${E(r.name)}" loading="lazy">
+                        <img src="${E(SiteData.profileImage(r))}" alt="${E(recName)}" loading="lazy">
                         <span class="model-status live-badge">LIVE</span>
                         <div class="recommended-hover"><i class="bi bi-box-arrow-up-right"></i></div>
                     </div>
                     <div class="recommended-info">
-                        <div class="recommended-name">${E(r.name)}</div>
+                        <div class="recommended-name">${E(recName)}</div>
                         <div class="recommended-meta">
                             <span class="recommended-username">@${E(r.slug)}</span>
                             <span class="mini-live-dot"></span>
