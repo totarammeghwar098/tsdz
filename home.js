@@ -325,7 +325,7 @@
     var ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f0009b'/%3E%3C/svg%3E";
 
     window.renderHome = function (root) {
-        document.title = 'NTAD';
+        document.title = 'TSDZ';
 
         var link = document.createElement('link');
         link.rel = 'icon';

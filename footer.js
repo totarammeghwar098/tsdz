@@ -27,7 +27,7 @@
 <footer class="site-footer">
     <div class="site-footer-inner">
         <div class="footer-brand">
-            <span class="footer-brand-name">NTAD</span>
+            <span class="footer-brand-name">TSDZ</span>
             <p>© ${new Date().getFullYear()} All Rights Reserved.</p>
         </div>
 
@@ -374,7 +374,7 @@
                 <p>If you believe that content on this website infringes
                 your copyright, please contact us with the relevant details
                 and the URL of the material.</p>
-                <p><strong>Contact:</strong> nand74603@gmail.com</p>
+                <p><strong>Contact:</strong> totarammeghwar098@gmail.com</p>
             `
         },
         privacy: {
@@ -387,7 +387,7 @@
                 <p>Cookies, analytics and third-party services may be used
                 depending on the features enabled on this website.</p>
                 <p>For privacy questions, contact:
-                <strong>nand74603@gmail.com</strong></p>
+                <strong>totarammeghwar098@gmail.com</strong></p>
             `
         },
         terms: {
@@ -399,14 +399,14 @@
                 access, or interfere with website operations.</p>
                 <p>Website content and services may change without prior notice.</p>
                 <p>For questions, contact:
-                <strong>nand74603@gmail.com</strong></p>
+                <strong>totarammeghwar098@gmail.com</strong></p>
             `
         },
         support: {
             title: 'Contact Support',
             html: `
                 <p>Need help or have a question? We are happy to assist.</p>
-                <p><strong>Email:</strong> nand74603@gmail.com</p>
+                <p><strong>Email:</strong> totarammeghwar098@gmail.com</p>
                 <p>Please include a clear description of your issue
                 when contacting support.</p>
             `

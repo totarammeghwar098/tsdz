@@ -1,12 +1,12 @@
 /* ============================================
-   NTAD SITE DATA (replaces MySQL `profiles` table)
+   TSDZ SITE DATA (replaces MySQL `profiles` table)
    Edit via /adminsahb.html  or by hand.
    admin.passwordHash = SHA-256(salt + password)
    ============================================ */
 window.SITE_DATA = {
   "version": 1,
   "admin": {
-    "salt": "ntad-7f3a9c21",
+    "salt": "tsdz-7f3a9c21",
     "passwordHash": "33685db00b5dedf4100342400e31a262b1230fbb4f8d81bb17d01f88defc0e56"
   },
   "nextId": 29,

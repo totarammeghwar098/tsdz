@@ -10,8 +10,8 @@
 (function () {
     'use strict';
 
-    var DRAFT_KEY = 'ntad_admin_draft_v1';
-    var SESSION_KEY = 'ntad_admin_ok';
+    var DRAFT_KEY = 'tsdz_admin_draft_v1';
+    var SESSION_KEY = 'tsdz_admin_ok';
     var EXTS = ['jpg', 'jpeg', 'png', 'gif', 'webp'];
 
     var BASE, data, pending = [], handle = null, handleOk = false, fsSupported = !!window.showDirectoryPicker;
@@ -107,7 +107,7 @@
     /* ---------------- IndexedDB (remember the chosen folder) ---------------- */
     function idb() {
         return new Promise(function (res, rej) {
-            var r = indexedDB.open('ntad_admin', 1);
+            var r = indexedDB.open('tsdz_admin', 1);
             r.onupgradeneeded = function () { r.result.createObjectStore('kv'); };
             r.onsuccess = function () { res(r.result); };
             r.onerror = function () { rej(r.error); };
@@ -218,7 +218,7 @@
     /* ---------------- save / export ---------------- */
     function serialize(d) {
         return '/* ============================================\n' +
-            '   NTAD SITE DATA (replaces MySQL `profiles` table)\n' +
+            '   TSDZ SITE DATA (replaces MySQL `profiles` table)\n' +
             '   Edit via /adminsahb.html  or by hand.\n' +
             '   admin.passwordHash = SHA-256(salt + password)\n' +
             '   ============================================ */\n' +
