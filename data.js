@@ -4,12 +4,12 @@
    admin.passwordHash = SHA-256(salt + password)
    ============================================ */
 window.SITE_DATA = {
-  "version": 1,
+  "version": 2,
   "admin": {
     "salt": "tsdz-7f3a9c21",
     "passwordHash": "8f3c2d81e6b1b8d374c475f51f10772e2c7710a6303d61e2666e14c469820780"
   },
-  "nextId": 29,
+  "nextId": 31,
   "profiles": [
     {
       "id": 2,
@@ -302,6 +302,32 @@ window.SITE_DATA = {
         "pic2.jpeg",
         "pic3.jpeg"
       ]
+    },
+    {
+      "id": 29,
+      "name": "Soraya Naomi",
+      "slug": "soraya-naomi",
+      "country": "",
+      "photos_count": 421,
+      "videos_count": 173,
+      "link": "",
+      "created_at": "2026-12-09 06:35:22",
+      "updated_at": "2026-12-09 06:35:22",
+      "profile_image": "",
+      "gallery": []
+    },
+    {
+      "id": 30,
+      "name": "Bubble Bunny",
+      "slug": "bubble-bunny",
+      "country": "",
+      "photos_count": 386,
+      "videos_count": 259,
+      "link": "",
+      "created_at": "2026-12-09 06:36:37",
+      "updated_at": "2026-12-09 06:36:37",
+      "profile_image": "",
+      "gallery": []
     }
   ]
 };
