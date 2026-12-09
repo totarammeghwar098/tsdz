@@ -313,8 +313,13 @@ window.SITE_DATA = {
       "link": "",
       "created_at": "2026-12-09 06:35:22",
       "updated_at": "2026-12-09 06:35:22",
-      "profile_image": "",
-      "gallery": []
+      "profile_image": "profile.jpeg",
+      "gallery": [
+        "pic1.jpeg",
+        "pic2.jpeg",
+        "pic3.jpeg",
+        "pic4.jpeg"
+      ]
     },
     {
       "id": 30,
@@ -326,8 +331,12 @@ window.SITE_DATA = {
       "link": "",
       "created_at": "2026-12-09 06:36:37",
       "updated_at": "2026-12-09 06:36:37",
-      "profile_image": "",
-      "gallery": []
+      "profile_image": "profile.jpeg",
+      "gallery": [
+        "pic1.jpeg",
+        "pic2.jpeg",
+        "pic3.jpeg"
+      ]
     }
   ]
 };
