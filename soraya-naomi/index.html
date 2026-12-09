@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TSDZ</title>
+</head>
+<body>
+<div id="app"></div>
+
+<!--
+  Router (replaces .htaccess + index.php):
+  "/"          -> home page (home.js)
+  "/<slug>"    -> profile page (profile.js)
+  On Cloudflare every profile has its own folder <slug>/index.html (a copy of this file), served at /brie-miller.
+  The admin panel creates/renames/deletes these folders for you.
+-->
+<script>
+(function () {
+    var P = location.protocol === 'file:' ? '' : '/';
+    ['data.js', 'lib.js', 'footer.js', 'home.js', 'profile.js'].forEach(function (f) {
+        document.write('<script src="' + P + f + '"><\/script>');
+    });
+})();
+</script>
+<script>
+(function () {
+    var root = document.getElementById('app');
+    var slug = SiteData.isFile
+        ? (new URLSearchParams(location.search).get('name') || '').trim()
+        : decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, '')).replace(/\.html$/, '').trim();
+
+    if (slug === '' || slug === 'index.html') {
+        renderHome(root);
+        return;
+    }
+
+    var profile = SiteData.bySlug(slug);
+    if (!profile) {
+        renderNotFound(root);
+        return;
+    }
+    renderProfile(root, profile);
+})();
+</script>
+</body>
+</html>
