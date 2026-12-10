@@ -4,12 +4,12 @@
    admin.passwordHash = SHA-256(salt + password)
    ============================================ */
 window.SITE_DATA = {
-  "version": 2,
+  "version": 3,
   "admin": {
     "salt": "tsdz-7f3a9c21",
     "passwordHash": "8f3c2d81e6b1b8d374c475f51f10772e2c7710a6303d61e2666e14c469820780"
   },
-  "nextId": 31,
+  "nextId": 32,
   "profiles": [
     {
       "id": 2,
@@ -336,6 +336,24 @@ window.SITE_DATA = {
         "pic1.jpeg",
         "pic2.jpeg",
         "pic3.jpeg"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Acelyn",
+      "slug": "acelyn",
+      "country": "",
+      "photos_count": 423,
+      "videos_count": 184,
+      "link": "",
+      "created_at": "2026-12-10 09:12:00",
+      "updated_at": "2026-12-10 09:12:00",
+      "profile_image": "profile.jpeg",
+      "gallery": [
+        "pic1.jpeg",
+        "pic2.jpeg",
+        "pic3.jpeg",
+        "pic4.jpeg"
       ]
     }
   ]
