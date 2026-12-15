@@ -1,1 +1,2 @@
 /:slug   /profile   200
+/:slug/   /profile.html   200
