@@ -8,13 +8,6 @@
 <body>
 <div id="app"></div>
 
-<!--
-  Router (replaces .htaccess + index.php):
-  "/"          -> home page (home.js)
-  "/<slug>"    -> profile page (profile.js)
-  On Cloudflare every profile has its own folder <slug>/index.html (a copy of this file), served at /brie-miller.
-  The admin panel creates/renames/deletes these folders for you.
--->
 <script>
 (function () {
     var P = location.protocol === 'file:' ? '' : '/';
@@ -30,16 +23,8 @@
         ? (new URLSearchParams(location.search).get('name') || '').trim()
         : decodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, '')).replace(/\.html$/, '').trim();
 
-    if (slug === '' || slug === 'index.html') {
-        renderHome(root);
-        return;
-    }
-
-    var profile = SiteData.bySlug(slug);
-    if (!profile) {
-        renderNotFound(root);
-        return;
-    }
+    var profile = slug ? SiteData.bySlug(slug) : null;
+    if (!profile) { renderNotFound(root); return; }
     renderProfile(root, profile);
 })();
 </script>
